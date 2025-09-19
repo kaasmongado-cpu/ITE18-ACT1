@@ -1,0 +1,178 @@
+/* General Page Styling */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #f5e6da, #f7d9d3);
+  color: #333;
+}
+
+header {
+  background-color: #8d6e63;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+
+header h1 {
+  font-family: Georgia, serif; 
+  margin: 0;
+}
+
+header p {
+  font-family: Verdana, sans-serif; 
+  margin: 5px 0 0 0;
+}
+
+/* Navigation Bar */
+.navbar {
+  padding: 15px 30px;      
+  text-align: left;         
+  border-bottom: 2px solid #e0cfc2;
+  position: sticky;       
+  top: 0;                  
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 30px; 
+}
+
+.navbar li {
+  display: inline;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #6a4646;
+  font-weight: bold;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+
+.navbar a:hover {
+  background-color: #7e4835de; 
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transform: scale(1.05);
+}
+
+
+
+/* Main Content */
+main {
+  padding: 10px;
+  text-align: center;
+  font-family: "Georgia", serif;
+  color: #5a4a42; 
+}
+
+
+/* Group Photos Section */
+.photos {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+}
+
+.photos img {
+  width: 350px;
+  height: 350px;
+  border-radius: 15px;
+  border: 4px solid #b55e12e6;
+  filter: blur(1px);
+  transition: filter 0.5s, transform 0.5s, box-shadow 0.5s;
+}
+
+
+.photos img:hover {
+  filter: blur(0);
+  transform: scale(1.08);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+
+
+.group-photo img:hover {
+  transform: scale(1.1);
+}
+
+/* Mission */
+.mission h2 {
+  font-family: Tahoma, sans-serif;  
+  color: #75573dc1;
+  margin-top: 50px;
+}
+
+.mission p {
+  margin-top: 50px;
+}
+
+.members {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.members h2 {
+  color: #8d6e63;
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.member-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.member-card {
+  background: #f1e3e3b8;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  width: 6000px;
+  text-align: left;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.member-card h3 {
+  margin: 0;
+  color: #6b5b81;
+}
+
+.member-card p {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.member-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 16px rgba(218, 64, 64, 0.863);
+}
+
+
+.members li:hover {
+  background: #be3889;
+}
+
+footer {
+  background-color: #8d6e63; 
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 200px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
